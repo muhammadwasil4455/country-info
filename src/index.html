@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <div class="flex flex-col sm:flex-row gap-3 sm:gap-0 justify-between bg-black py-4 px-4 items-center">
+        <h1 class=" text-white font-bold text-lg">Country</h1>
+
+        <div class="relative w-full sm:w-[400px]">
+            <input id="search" class="w-full bg-gray-200 rounded-3xl p-3 pr-[140px] font-semibold outline-0" type="text"
+                placeholder="Enter your country name">
+
+            <button id="btn" class="bg-amber-300 absolute right-1 top-1 bottom-1 rounded-3xl px-6 font-semibold">
+                Click
+            </button>
+        </div>
+    </div>
+
+    <div class="bg-gray-400 min-h-screen flex justify-center items-center">
+        <div class="w-full h-screen sm:max-w-[350px] sm:h-auto flex flex-col p-1.5 rounded-2xl " id="card">
+            <div class="bg-red-600 rounded-3xl  text-white p-4 w-full sm:w-[300px]">
+                <img src="assets/download.png" class="w-full h-48 object-cover">
+                <h1 class="text-xl font-bold mt-2">pakistan</h1>
+                <h1>capital : islamabad</h1>
+                <p class="py-6">Region: Asia</p>
+                <p>Population: 241,499,431p>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
